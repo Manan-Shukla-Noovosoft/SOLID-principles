@@ -1,4 +1,4 @@
-package org.example.solidprincipals
+package org.example.solidPrincipals
 
 import org.springframework.boot.autoconfigure.SpringBootApplication
 import org.springframework.boot.runApplication
